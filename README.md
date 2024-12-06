@@ -7,12 +7,28 @@
 
 <!--
 
-TEMPLATE
+README TEMPLATE
 
 - Day 1
   - [Instructions]()
   - Solution(s)
     - [Part 1]()
     - [Part 2]()
+
+INPUT TEMPLATE
+
+```js
+const exampleInput = ``;
+
+const puzzleInput = ``;
+
+export { exampleInput, puzzleInput };
+```
+
+IMPORT TEMPLATE
+
+```js
+import { exampleInput, puzzleInput } from "";
+```
 
 -->
