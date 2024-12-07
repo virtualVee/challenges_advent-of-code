@@ -22,7 +22,7 @@ const locationIDLists = transformInput(puzzleInput);
 const orderList1Ascending = (list) =>
   list.map((item, index) => item[0]).sort((a, b) => a - b);
 
-// console.log("orderList1Ascending >", orderList1Ascending(exampleLists));
+// console.log("orderExampleList1Ascending >", orderList1Ascending(exampleLists));
 
 // console.log(
 //   "orderLocationIDList1Ascending >",
@@ -33,14 +33,14 @@ const orderList1Ascending = (list) =>
 const orderList2Ascending = (list) =>
   list.map((item, index) => item[1]).sort((a, b) => a - b);
 
-// console.log("orderList2Ascending >", orderList2Ascending(exampleLists));
+// console.log("orderExampleList2Ascending >", orderList2Ascending(exampleLists));
 
 // console.log(
 //   "orderLocationIDList2Ascending >",
 //   orderList2Ascending(locationIDLists)
 // );
 
-// Save result of orderList1Ascending/orderList2Ascending into a variable, so it can be re-used.
+// Save result of orderExampleList1Ascending & orderExampleList2Ascending into variables, so it can be re-used.
 let exampleList1 = orderList1Ascending(exampleLists);
 let exampleList2 = orderList2Ascending(exampleLists);
 

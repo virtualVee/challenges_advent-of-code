@@ -5,22 +5,19 @@ const transformInput = (input) =>
     .split("\n")
     .map((pair) => pair.match(/[^ ]+/g).map((number) => Number(number)));
 
-// console.log("transformExampleInput >", transformInput(exampleInput));
+console.log("transformExampleInput >", transformInput(exampleInput));
 console.log("transformPuzzleInput >", transformInput(puzzleInput));
 
 const exampleReports = transformInput(exampleInput);
 const reportsList = transformInput(puzzleInput);
 
-const checkIfLevelIsSafe = (reports) =>
-  reports
-    .map((level, index) => {
-      if (level[0] > level[1] && level[index] - level[index + 1] <= 2)
-        return "safe";
-      if (level[0] < level[1] && level[index + 1] - level[index] <= 3)
-        return "safe";
-      else return "unsafe";
-    })
-    .filter((result) => result === "safe").length;
+// let report = [7, 6, 4, 2, 1];
+// let report = [1, 2, 7, 8, 9];
+// let report = [9, 7, 6, 2, 1];
+// let report = [1, 3, 2, 4, 5];
+// let report = [8, 6, 4, 4, 1];
+// let report = [1, 3, 6, 7, 9];
 
-console.log("checkIfLevelIsSafe >", checkIfLevelIsSafe(exampleReports));
-console.log("checkIfLevelIsSafe >", checkIfLevelIsSafe(reportsList));
+// const checkLevelIsSafe = (report) => {};
+
+// console.log("checkLevelIsSafe >", checkLevelIsSafe(report));
