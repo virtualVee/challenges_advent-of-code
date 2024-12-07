@@ -1,13 +1,12 @@
 import { exampleInput, puzzleInput } from "./2024-12-01_input.js";
 
-// Transform input into an array of arrays, with each of the inner arrays containing a pair - first item in pair belongs to location ID list one, second item in pair belongs to location ID list two.
+// Transform input into an array of arrays. Each of the inner arrays contains a pair - first item in pair belongs to location ID list one, second item in pair belongs to location ID list two.
 const transformInput = (input) =>
   input
     .split("\n")
     .map((pair) => pair.match(/[^ ]+/g).map((number) => Number(number)));
 
 // console.log("transformExampleInput >", transformInput(exampleInput));
-
 // console.log("transformPuzzleInput >", transformInput(puzzleInput));
 
 // Save result of transformInput into a variable, so it can be re-used.
@@ -45,9 +44,16 @@ const orderList2Ascending = (list) =>
 let exampleList1 = orderList1Ascending(exampleLists);
 let exampleList2 = orderList2Ascending(exampleLists);
 
+// console.log("exampleList1>", exampleList1);
+// console.log("exampleList2>", exampleList2);
+
 let locationIDList1 = orderList1Ascending(locationIDLists);
 let locationIDList2 = orderList2Ascending(locationIDLists);
 
+// console.log("locationIDList1 >", locationIDList1);
+// console.log("locationIDList1 >", locationIDList2);
+
+// Use both lists to calculate the total distance between them - sum the distances between each of the value pairs.
 const calculateDistance = (list1, list2) =>
   list1
     .map((item, index) => [item, list2[index]])
@@ -60,11 +66,11 @@ const calculateDistance = (list1, list2) =>
     );
 
 console.log(
-  "calculateDistance >",
+  "calculateDistance (exampleInput) >",
   calculateDistance(exampleList1, exampleList2)
 ); // 11
 
 console.log(
-  "calculateDistance >",
+  "calculateDistance (puzzleInput) >",
   calculateDistance(locationIDList1, locationIDList2)
 ); // 1223326
