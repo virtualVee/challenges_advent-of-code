@@ -6,10 +6,10 @@ const transformInput = (input) =>
     .split("\n")
     .map((pair) => pair.match(/[^ ]+/g).map((number) => Number(number)));
 
-// console.log("transformExampleInput >", transformInput(exampleInput));
-// console.log("transformPuzzleInput >", transformInput(puzzleInput));
+// console.log("transformInput(exampleInput) >", transformInput(exampleInput));
+// console.log("transformInput(puzzleInput) >", transformInput(puzzleInput));
 
-// Save result of transformInput into a variable, so it can be re-used.
+// Save result of transformInput into variables, so they can be re-used.
 const exampleLists = transformInput(exampleInput);
 
 // console.log("exampleLists >", exampleLists);
@@ -23,19 +23,19 @@ const orderListAscending = (list, spot) =>
   list.map((item, index) => item[spot]).sort((a, b) => a - b);
 
 // console.log(
-//   "orderListAscending (exampleLists[0]) >",
+//   "orderListAscending(exampleLists, 0) >",
 //   orderListAscending(exampleLists, 0)
 // );
 // console.log(
-//   "orderListAscending (exampleLists[1]) >",
+//   "orderListAscending(exampleLists, 1) >",
 //   orderListAscending(exampleLists, 1)
 // );
 // console.log(
-//   "orderListAscending (locationIDLists[0]) >",
+//   "orderListAscending(locationIDLists, 0) >",
 //   orderListAscending(locationIDLists, 0)
 // );
 // console.log(
-//   "orderListAscending (locationIDLists[1]) >",
+//   "orderListAscending(locationIDLists, 1) >",
 //   orderListAscending(locationIDLists, 1)
 // );
 
@@ -65,11 +65,11 @@ const calculateDistance = (list1, list2) =>
     );
 
 console.log(
-  "calculateDistance (exampleInput) >",
+  "calculateDistance (example) >",
   calculateDistance(exampleList1, exampleList2)
 ); // 11
 
 console.log(
-  "calculateDistance (puzzleInput) >",
+  "calculateDistance (puzzle) >",
   calculateDistance(locationIDList1, locationIDList2)
 ); // 1223326
