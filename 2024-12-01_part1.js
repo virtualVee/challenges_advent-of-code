@@ -18,40 +18,39 @@ const locationIDLists = transformInput(puzzleInput);
 
 // console.log("locationIDLists >", locationIDLists);
 
-// Order the elements on the left side of each of the inner arrays in ascending order.
-const orderList1Ascending = (list) =>
-  list.map((item, index) => item[0]).sort((a, b) => a - b);
-
-// console.log("orderExampleList1Ascending >", orderList1Ascending(exampleLists));
+// Order the elements inside each of the inner arrays in ascending order. Passing index 0 orders items on the left, passing index 1 orders items on the right.
+const orderListAscending = (list, spot) =>
+  list.map((item, index) => item[spot]).sort((a, b) => a - b);
 
 // console.log(
-//   "orderLocationIDList1Ascending >",
-//   orderList1Ascending(locationIDLists)
+//   "orderListAscending (exampleLists[0]) >",
+//   orderListAscending(exampleLists, 0)
 // );
-
-// Order the elements on the right side of each of the inner arrays in ascending order.
-const orderList2Ascending = (list) =>
-  list.map((item, index) => item[1]).sort((a, b) => a - b);
-
-// console.log("orderExampleList2Ascending >", orderList2Ascending(exampleLists));
-
 // console.log(
-//   "orderLocationIDList2Ascending >",
-//   orderList2Ascending(locationIDLists)
+//   "orderListAscending (exampleLists[1]) >",
+//   orderListAscending(exampleLists, 1)
+// );
+// console.log(
+//   "orderListAscending (locationIDLists[0]) >",
+//   orderListAscending(locationIDLists, 0)
+// );
+// console.log(
+//   "orderListAscending (locationIDLists[1]) >",
+//   orderListAscending(locationIDLists, 1)
 // );
 
-// Save result of orderExampleList1Ascending & orderExampleList2Ascending into variables, so it can be re-used.
-let exampleList1 = orderList1Ascending(exampleLists);
-let exampleList2 = orderList2Ascending(exampleLists);
+// Save results of orderListAscending into variables, so they can be re-used.
+const exampleList1 = orderListAscending(exampleLists, 0);
+const exampleList2 = orderListAscending(exampleLists, 1);
 
-// console.log("exampleList1>", exampleList1);
-// console.log("exampleList2>", exampleList2);
+// console.log("exampleList1 >", exampleList1);
+// console.log("exampleList2 >", exampleList2);
 
-let locationIDList1 = orderList1Ascending(locationIDLists);
-let locationIDList2 = orderList2Ascending(locationIDLists);
+const locationIDList1 = orderListAscending(locationIDLists, 0);
+const locationIDList2 = orderListAscending(locationIDLists, 1);
 
 // console.log("locationIDList1 >", locationIDList1);
-// console.log("locationIDList1 >", locationIDList2);
+// console.log("locationIDList2 >", locationIDList2);
 
 // Use both lists to calculate the total distance between them - sum the distances between each of the value pairs.
 const calculateDistance = (list1, list2) =>
