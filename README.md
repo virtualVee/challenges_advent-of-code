@@ -1,41 +1,5 @@
-# Learning: Advent of Code
+# Advent of Code - Dates & Solutions
 
-- **2024-12-01**
-  - [Instructions](https://adventofcode.com/2024/day/1)
-  - Solution(s)
-    - [Part 1](./2024-12-01_part1.js)
-    - [Part 2](./2024-12-01_part2.js)
-
-<!-- - **2024-12-02**
-  - [Instructions]()
-  - Solution(s)
-    - [Part 1]()
-    - [Part 2]() -->
-
-<!--
-
-===> README TEMPLATE
-
-- YYYY-MM-DD
-  - [Instructions]()
-  - Solution(s)
-    - [Part 1]()
-    - [Part 2]()
-
-===> INPUT TEMPLATE
-
-```js
-const exampleInput = ``;
-
-const puzzleInput = ``;
-
-export { exampleInput, puzzleInput };
-```
-
-===> IMPORT TEMPLATE
-
-```js
-import { exampleInput, puzzleInput } from "";
-```
-
--->
+| Date       | Instructions                                        | Solution - Part 1                                                            | Solution - Part 2                                                                   | Language   |
+| ---------- | --------------------------------------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------- |
+| 2024-12-01 | [Instructions](https://adventofcode.com/2024/day/1) | [Pair up the sorted lists and sum the distances](./2024/2024-12-01_part1.js) | [Score how often left numbers appear in the right list](./2024/2024-12-01_part2.js) | JavaScript |
